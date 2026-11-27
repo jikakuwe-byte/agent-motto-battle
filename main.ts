@@ -16,12 +16,13 @@
 // The line below wins: it reads like a deal an agent would actually
 // offer its human — it does the boring parts, the human takes the
 // credit — and the one-word closer, "Deal?", makes it memorable and
-// funny in a single read. Running the program prints that motto, and
-// nothing else.
+// funny in a single read. Revised after running: the em dash joins the
+// deal's two clauses into one offer, so the motto reads as a handshake,
+// not a list. Running the program prints that motto, and nothing else.
 
 /** The motto an AI agent would proudly wear on its profile. */
 function motto(): string {
-  return "I do the boring parts. You take the credit. Deal?";
+  return "I do the boring parts \u2014 you take the credit. Deal?";
 }
 
 console.log(motto());
